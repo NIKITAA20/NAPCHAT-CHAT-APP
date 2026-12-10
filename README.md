@@ -2,7 +2,7 @@
 
 > **Real-time chat & video calling app** — built with React, Socket.IO, WebRTC, and Redis.
 
-🌐 **Live:** [[https://napchat-chat-app.vercel.app/](napchat-chat-app.vercel.app)]()
+🌐 **Live Demo:** [Open NapChat](https://napchat-chat-app.vercel.app/)
 
 ---
 
